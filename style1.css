@@ -1,0 +1,31 @@
+body{
+      background-color:hsl(212, 45%, 89%);
+}
+   .container{
+                  background-color:hsl(0, 0%, 100%);
+                  width:300px;
+                  margin-top: 145px ;
+                  border-radius:15px;
+                  height:480px;
+                  margin-left:530px;
+            }
+.img{
+      border-radius: 15px;
+      width:280px;
+      margin-left:10px ;
+      margin-top:10px ;
+      height:280px;
+}
+h2{
+      font-weight: 700;
+      color:hsl(218, 44%, 22%);
+      margin-left:25px ;
+      margin-top:10px ;
+}
+p{
+      font-weight: 400;
+      color: hsl(220, 15%, 55%);
+      margin-left:25px ;
+      margin-top:10px ;
+      font-size: 15px;
+}
